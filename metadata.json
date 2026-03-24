@@ -1,0 +1,5 @@
+{
+  "name": "Meeting Archive",
+  "description": "A professional meeting recording and transcription management application.",
+  "requestFramePermissions": ["microphone"]
+}
